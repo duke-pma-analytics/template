@@ -1,0 +1,52 @@
+# Data — never commit raw or processed ABCD data
+data/
+output/
+results/
+*.parquet
+*.csv
+*.tsv
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Environments
+envs/
+.venv/
+venv/
+env/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+lightning_logs/
+wandb/
+mlruns/
+
+# Secrets
+*.pem
+*.key
+credentials*
